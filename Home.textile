@@ -1,0 +1,2 @@
+Welcome to the golang wiki!
+主要记录一些日常编写使用的函数
